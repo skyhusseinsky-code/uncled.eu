@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151c18">
+  <title>Abdullah Therapy — хиджама и массаж в Махачкале</title>
+  <meta name="description" content="Хиджама, массаж, вакуумная терапия и лазерная эпиляция в Махачкале. Прайс и заявка на приём к Абдулле Курбанову в WhatsApp.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Abdullah Therapy">
+  <meta property="og:title" content="Abdullah Therapy — восстановление тела в Махачкале">
+  <meta property="og:description" content="Хиджама, массаж и процедуры по уходу за телом. Услуги, стоимость и запись к Абдулле Курбанову.">
+  <meta property="og:image" content="assets/images/studio.webp">
+  <link rel="icon" href="assets/icons/flower-2.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cormorant-regular-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script defer src="js/vendor/gsap.min.js"></script>
+  <script defer src="js/vendor/ScrollTrigger.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/booking.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#home">К основному содержанию</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#home" aria-label="Abdullah Therapy — главная"><i class="icon icon-flower" aria-hidden="true"></i><span>Abdullah <small>Therapy</small></span></a>
+      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false"><i class="icon icon-menu" aria-hidden="true"></i><span class="visually-hidden">Открыть меню</span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <a href="#home" aria-current="location">Главная</a>
+        <a href="#services">Услуги</a>
+        <a href="#about">О мастере</a>
+        <a href="#safety">Безопасность</a>
+        <a href="#contacts">Контакты</a>
+        <button class="button button-outline menu-book" type="button" data-book>Записаться</button>
+      </nav>
+    </div>
+    <span class="scroll-progress" aria-hidden="true"></span>
+  </header>
+
+  <main id="home" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow hero-reveal"><i class="icon icon-pin" aria-hidden="true"></i> Махачкала · Семендер</p>
+          <h1 id="hero-title"><span class="hero-reveal">Восстановление</span> <span class="hero-reveal">начинается</span> <em class="hero-reveal">с заботы о себе</em></h1>
+          <p class="hero-description hero-reveal">Хиджама, массаж и процедуры по уходу за телом в Махачкале</p>
+          <div class="hero-actions hero-reveal">
+            <button type="button" class="button button-gold" data-book>Записаться на процедуру</button>
+            <a class="button button-outline" href="#services">Посмотреть услуги</a>
+          </div>
+        </div>
+        <figure class="hero-photo" data-hero-photo>
+          <div class="hero-image"><img data-photo="portrait" src="assets/images/portrait.webp" alt="Иллюстрация: мастер готовит массажный стол" width="900" height="1200" fetchpriority="high"></div>
+          <figcaption class="photo-tag">Иллюстрация</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="visit-strip">
+      <div class="wrap visit-strip-inner">
+        <div><i class="icon icon-clock" aria-hidden="true"></i><span data-hours></span></div>
+        <a href="#contacts"><i class="icon icon-pin" aria-hidden="true"></i><span data-street></span></a>
+        <a data-phone-link><i class="icon icon-phone" aria-hidden="true"></i><span data-phone></span></a>
+      </div>
+    </div>
+
+    <section class="section wrap services" id="services" aria-labelledby="services-title">
+      <div class="section-lead" data-reveal>
+        <div><p class="eyebrow">Прайс</p><h2 id="services-title">Услуги и цены</h2></div>
+        <p>Выберите процедуру, чтобы узнать её продолжительность и предложить удобное время визита.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Категории услуг" id="filters"></div>
+      <p class="visually-hidden" role="status" id="filter-status"></p>
+      <div class="service-grid" id="service-list"></div>
+      <p class="notice"><i class="icon icon-info" aria-hidden="true"></i><span>Время указано ориентировочно. При необходимости специалист уделит вам дополнительное время без доплаты. Элементы ЛФК и растяжка во время массажа входят в стоимость.</span></p>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <figure class="about-photo" data-reveal>
+          <img data-photo="about" src="assets/images/practice.webp" alt="Иллюстрация: подготовка стола к процедуре" width="640" height="430" loading="lazy" decoding="async">
+          <figcaption class="photo-tag">Иллюстрация</figcaption>
+        </figure>
+        <div class="about-content" data-reveal>
+          <p class="eyebrow">О мастере</p>
+          <h2 id="about-title">Курбанов<br>Абдулла</h2>
+          <p class="about-role">Мастер по восстановлению тела</p>
+          <p>Практикую хиджаму с 2025 года. Профессиональную деятельность начал в 2026 году. Проходил обучение в трёх местах и сейчас заканчиваю курсы по ЛФК и иглоукалыванию.</p>
+          <details class="certificates">
+            <summary>Сертификаты <i class="icon icon-plus" aria-hidden="true"></i></summary>
+            <div class="certificate-content" id="certificate-list"><p>Фотографии сертификатов будут добавлены после получения оригиналов.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section safety" id="safety" aria-labelledby="safety-title">
+      <div class="wrap safety-grid">
+        <div data-reveal>
+          <p class="eyebrow">Перед визитом</p>
+          <h2 id="safety-title">Гигиена и<br>безопасность</h2>
+          <div class="safety-notes">
+            <article><i class="icon icon-shield" aria-hidden="true"></i><div><h3>Подготовка рабочего места</h3><p>До записи можно уточнить у специалиста, как подготавливают рабочие поверхности и расходные материалы для выбранной процедуры.</p></div></article>
+            <article><i class="icon icon-heart" aria-hidden="true"></i><div><h3>Индивидуальный подход</h3><p>Перед визитом специалист уточнит самочувствие, ограничения и особенности, которые важно учесть.</p></div></article>
+          </div>
+        </div>
+        <div class="accordion" data-reveal>
+          <h3>Противопоказания</h3>
+          <p>При наличии противопоказаний или сомнений предварительно проконсультируйтесь с врачом.</p>
+          <details><summary>Температура и острые инфекции <i class="icon icon-plus" aria-hidden="true"></i></summary><p>Повышенная температура, признаки острой инфекции или выраженное недомогание требуют предварительной оценки состояния.</p></details>
+          <details><summary>Раны и кожные инфекции <i class="icon icon-plus" aria-hidden="true"></i></summary><p>Открытые раны и кожные инфекции важно учитывать при выборе процедуры и зоны воздействия.</p></details>
+          <details><summary>Подозрение на тромбоз <i class="icon icon-plus" aria-hidden="true"></i></summary><p>При подозрении на тромбоз обратитесь за медицинской помощью до записи на процедуру.</p></details>
+          <details><summary>Травмы, переломы и операции <i class="icon icon-plus" aria-hidden="true"></i></summary><p>После свежей травмы, перелома или недавней операции обсудите с врачом сроки и допустимость процедуры.</p></details>
+          <details><summary>Анемия и склонность к кровотечениям <i class="icon icon-plus" aria-hidden="true"></i></summary><p>Выраженная анемия и склонность к кровотечениям особенно важны при обсуждении хиджамы.</p></details>
+          <details><summary>Беременность <i class="icon icon-plus" aria-hidden="true"></i></summary><p>При беременности согласуйте выбранную процедуру с наблюдающим врачом.</p></details>
+          <details><summary>Онкологические заболевания <i class="icon icon-plus" aria-hidden="true"></i></summary><p>Возможность процедуры следует заранее обсудить с лечащим врачом.</p></details>
+          <details><summary>Другие медицинские ограничения <i class="icon icon-plus" aria-hidden="true"></i></summary><p>Если у вас есть хронические заболевания, вы принимаете лекарства или проходите лечение, обсудите с врачом допустимость выбранной процедуры.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="section-lead" data-reveal><div><p class="eyebrow">Галерея</p><h2 id="gallery-title">Кабинет и рабочее место</h2></div><p id="gallery-note">В галерее пока временные иллюстрации.</p></div>
+        <div class="gallery-grid" id="gallery-list"></div>
+      </div>
+    </section>
+
+    <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="wrap contacts-grid">
+        <div data-reveal>
+          <p class="eyebrow">Контакты</p>
+          <h2 id="contacts-title">Как добраться</h2>
+          <address>
+            <p><i class="icon icon-pin" aria-hidden="true"></i><span><strong data-address></strong><br><span data-landmarks></span></span></p>
+            <p><i class="icon icon-clock" aria-hidden="true"></i><span data-hours></span></p>
+            <p><i class="icon icon-phone" aria-hidden="true"></i><a data-phone-link data-phone></a></p>
+          </address>
+          <div class="social-links" data-social-links></div>
+        </div>
+        <div class="map-box" data-reveal>
+          <iframe id="location-map" title="Расположение кабинета" loading="lazy" referrerpolicy="no-referrer" hidden></iframe>
+          <div class="map-content">
+            <i class="icon icon-pin" aria-hidden="true"></i>
+            <p class="map-heading" data-street></p>
+            <p id="map-note">Маршрут ведёт к указанному адресу. Вход в кабинет уточните у специалиста.</p>
+            <div class="map-actions">
+              <a class="button button-outline" id="map-search" target="_blank" rel="noopener noreferrer">Яндекс Карты</a>
+              <a class="button button-green" id="map-route" target="_blank" rel="noopener noreferrer">Построить маршрут</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <div><a class="brand" href="#home" aria-label="Abdullah Therapy — наверх"><i class="icon icon-flower" aria-hidden="true"></i><span>Abdullah <small>Therapy</small></span></a><p>Курбанов Абдулла</p></div>
+        <nav class="footer-nav" aria-label="Навигация в подвале"><a href="#services">Услуги</a><a href="#about">О мастере</a><a href="#safety">Безопасность</a><a href="#contacts">Контакты</a></nav>
+        <div class="footer-contact"><a data-phone-link data-phone></a><div class="social-links" data-social-links></div></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year">2026</span> Abdullah Therapy</span><button class="text-button" type="button" id="privacy-open">Данные заявки</button></div>
+    </div>
+  </footer>
+
+  <dialog class="dialog booking-dialog" id="booking" aria-labelledby="booking-title" aria-describedby="booking-intro">
+    <div class="dialog-body">
+      <form method="dialog" class="close-form"><button type="submit" class="icon-button" aria-label="Закрыть окно записи"><i class="icon icon-x" aria-hidden="true"></i></button></form>
+      <p class="eyebrow">WhatsApp</p>
+      <h2 id="booking-title">Запись на процедуру</h2>
+      <p id="booking-intro">Выберите желаемое время. Специалист подтвердит запись в переписке.</p>
+      <form id="booking-form">
+        <div class="booking-fields">
+          <label for="booking-service">Процедура</label>
+          <select id="booking-service" name="service" required autofocus><option value="">Выберите процедуру</option></select>
+          <output id="booking-summary" for="booking-service" hidden></output>
+          <label for="booking-name">Ваше имя</label>
+          <input id="booking-name" name="name" type="text" autocomplete="given-name" placeholder="Как к вам обращаться" required maxlength="80">
+          <div class="date-time">
+            <div><label for="booking-date">Желаемая дата</label><input id="booking-date" name="date" type="date" required aria-describedby="date-note"><small id="date-note">Пятница — выходной.</small></div>
+            <div><label for="booking-time">Желаемое время</label><input id="booking-time" name="time" type="time" required aria-describedby="time-note" disabled><small id="time-note">По Махачкале (МСК).</small></div>
+          </div>
+        </div>
+        <p id="booking-status" class="form-status" role="status" hidden></p>
+        <button class="button button-green booking-submit" type="submit">Продолжить в WhatsApp</button>
+        <p class="booking-disclosure">Имя и детали визита войдут в текст сообщения. Перед отправкой его можно проверить и изменить в WhatsApp.</p>
+        <a id="booking-fallback" target="_blank" rel="noopener noreferrer" hidden>Открыть подготовленное сообщение</a>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog class="dialog lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <form method="dialog" class="close-form"><button type="submit" class="icon-button" aria-label="Закрыть галерею" autofocus><i class="icon icon-x" aria-hidden="true"></i></button></form>
+    <div class="lightbox-stage">
+      <button class="icon-button lightbox-prev" type="button" aria-label="Предыдущее фото"><i class="icon icon-left" aria-hidden="true"></i></button>
+      <img alt="" id="lightbox-image" width="640" height="430">
+      <button class="icon-button lightbox-next" type="button" aria-label="Следующее фото"><i class="icon icon-right" aria-hidden="true"></i></button>
+    </div>
+    <p id="lightbox-title" aria-live="polite">Галерея</p>
+  </dialog>
+
+  <dialog class="dialog privacy-dialog" id="privacy" aria-labelledby="privacy-title">
+    <div class="dialog-body">
+      <form method="dialog" class="close-form"><button type="submit" class="icon-button" aria-label="Закрыть сведения о заявке" autofocus><i class="icon icon-x" aria-hidden="true"></i></button></form>
+      <h2 id="privacy-title">Данные заявки</h2>
+      <p>Форма готовит текст сообщения с вашим именем, процедурой, датой и временем. Эти данные передаются в WhatsApp при переходе из формы. Самостоятельно отправьте сообщение Абдулле Курбанову, чтобы согласовать визит.</p>
+      <p>На сайте нет базы записей. По вопросам о переписке можно связаться со специалистом по телефону <a data-phone-link data-phone></a>.</p>
+    </div>
+  </dialog>
+
+  <noscript><p class="noscript">Для каталога и формы нужен JavaScript. Для записи позвоните по номеру <a href="tel:+79288658474">+7 (928) 865-84-74</a>.</p></noscript>
+</body>
+</html>
