@@ -1,0 +1,47 @@
+/* Mobile-first portrait, certificates and client media. */
+.hero-grid {gap:24px;padding-top:34px;}
+.hero-photo .hero-image {display:none;}
+.hero-actions {display:grid;grid-template-columns:1fr;}
+.hero-practitioner {display:grid;grid-template-columns:84px minmax(0,1fr);align-items:center;gap:14px;padding:12px;background:#232e27;border:1px solid #546356;color:var(--ivory);}
+.hero-practitioner img {width:100%;aspect-ratio:1;object-fit:cover;}
+.hero-practitioner strong {display:block;font:500 clamp(1.45rem,6vw,2rem)/1 var(--serif);}
+.hero-practitioner small {display:block;margin-top:3px;color:#d4dbd1;font-size:.83rem;line-height:1.35;}
+.hero-practitioner a {display:inline-flex;align-items:center;min-height:32px;color:var(--gold-text);font-size:.84rem;font-weight:800;}
+.reviews {background:#e5ebe0;}
+.reviews h2 {margin-top:0;}
+.review-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
+.review-card {min-width:0;background:var(--paper);border:1px solid #b8c5b5;}
+.review-card video {display:block;width:100%;aspect-ratio:4/5;object-fit:contain;background:var(--forest-dark);}
+.review-card h3 {padding:8px 10px 11px;font-size:.875rem;line-height:1.4;}
+.certificate-images {grid-template-columns:repeat(3,minmax(0,1fr));}
+.certificate-images a {display:grid;align-content:start;gap:6px;min-width:0;font-size:.8rem;line-height:1.35;}
+.certificate-images img {aspect-ratio:1.24;object-fit:contain;background:var(--paper);}
+@media (min-width:490px) {
+  .hero-actions {display:flex;}
+  .hero-practitioner {grid-template-columns:106px minmax(0,1fr);}
+}
+@media (min-width:810px) {
+  .hero-photo .hero-image {display:block;height:clamp(390px,36vw,570px);}
+  .hero-practitioner {position:absolute;inset:auto 16px 16px;justify-content:start;grid-template-columns:106px minmax(0,1fr);background:#151c18f5;}
+  .review-grid {grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;}
+}
+@media (min-width:970px) {
+  .main-nav,.main-nav.is-open {gap:clamp(10px,1.55vw,24px);}
+}
+
+.service-card-text {grid-template-rows:1fr;min-height:180px;border-top:3px solid var(--forest);}
+.service-card-text .service-content {justify-content:center;}
+.main-nav.is-open {max-height:calc(100dvh - var(--header));overflow:auto;}
+.about-photo img {object-position:center 25%;}
+@media (max-width:619px) {
+  .gallery-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
+  .gallery-label {font-size:.87rem;line-height:1.35;}
+}
+@media (min-width:970px) {
+  .main-nav.is-open {overflow:visible;}
+}
+
+@media (min-width:810px) and (max-width:1100px) {
+  .hero-practitioner {grid-template-columns:78px minmax(0,1fr);gap:10px;}
+  .hero-practitioner strong {font-size:1.55rem;}
+}
